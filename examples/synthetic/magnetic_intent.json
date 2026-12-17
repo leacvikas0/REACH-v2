@@ -1,0 +1,230 @@
+{
+  "clip": "magnetic_chorus_demo",
+  "fps": 24,
+  "outfit_clearance": true,
+  "source": "Short-form pop choreography chorus example (8.0s slice)",
+  "director_notes": "Cross-proportion stylized chibi dance retargeting: seamless 15-bone hands + Cropped-ROI 3D hand tracking + rhythmic 131-BPM fan pulse + wide cheek L-frames + high turn arc + upward finale push.",
+  "beats": [
+    {
+      "name": "intro_cross_wave",
+      "t0": 0.00,
+      "t1": 0.56,
+      "ramp_s": 0.12,
+      "LH": {"gesture": "open_splay", "gesture_weight": 0.65},
+      "RH": {"gesture": "open_splay", "gesture_weight": 0.65},
+      "face": {"eye": 0, "mouth": 2}
+    },
+    {
+      "name": "face_frame_chin_cup",
+      "t0": 0.64,
+      "t1": 1.02,
+      "ramp_s": 0.14,
+      "head_coop": {"pitch_deg": 6.0, "roll_deg": -7.0, "spine_lean_deg": 2.5},
+      "LH": {
+        "frame": "head",
+        "offset_flz": [0.155, 0.082, -0.025],
+        "palm_facing": "camera",
+        "gesture": "open_splay",
+        "gesture_weight": 0.94,
+        "ik_weight": 0.96
+      },
+      "RH": {
+        "frame": "head",
+        "offset_flz": [0.155, -0.082, -0.025],
+        "palm_facing": "camera",
+        "gesture": "open_splay",
+        "gesture_weight": 0.94,
+        "ik_weight": 0.96
+      },
+      "face": {"eye": 0, "mouth": 2}
+    },
+    {
+      "name": "magnet_chin_points",
+      "t0": 1.16,
+      "t1": 1.90,
+      "ramp_s": 0.14,
+      "head_coop": {"pitch_deg": 4.5, "roll_deg": 7.0, "spine_lean_deg": 2.0},
+      "LH": {
+        "frame": "head",
+        "offset_flz": [0.155, 0.095, -0.018],
+        "palm_facing": "inward_point",
+        "gesture": "index_point",
+        "gesture_weight": 0.98,
+        "ik_weight": 0.95
+      },
+      "RH": {
+        "frame": "head",
+        "offset_flz": [0.155, -0.095, -0.018],
+        "palm_facing": "inward_point",
+        "gesture": "index_point",
+        "gesture_weight": 0.98,
+        "ik_weight": 0.95
+      },
+      "face": {"eye": 4, "mouth": 2}
+    },
+    {
+      "name": "groove_arms_sway",
+      "t0": 2.04,
+      "t1": 3.28,
+      "ramp_s": 0.18,
+      "LH": {"gesture": "peekaboo_spread", "gesture_weight": 0.45},
+      "RH": {"gesture": "peekaboo_spread", "gesture_weight": 0.45},
+      "face": {"eye": 3, "mouth": 2}
+    },
+    {
+      "name": "double_diag_magnet_point",
+      "t0": 3.48,
+      "t1": 4.22,
+      "ramp_s": 0.14,
+      "head_coop": {"pitch_deg": -2.0, "roll_deg": 7.0},
+      "RH": {
+        "frame": "chest",
+        "offset_flz": [0.195, -0.225, 0.068],
+        "palm_facing": "diag_up_right",
+        "gesture": "index_point",
+        "gesture_weight": 0.96,
+        "ik_weight": 0.94
+      },
+      "LH": {
+        "frame": "chest",
+        "offset_flz": [0.225, -0.045, -0.055],
+        "palm_facing": "diag_up_right",
+        "gesture": "index_point",
+        "gesture_weight": 0.96,
+        "ik_weight": 0.94
+      },
+      "face": {"eye": 3, "mouth": 2}
+    },
+    {
+      "name": "turn_low_forward_arc",
+      "t0": 4.30,
+      "t1": 4.62,
+      "ramp_s": 0.12,
+      "RH": {
+        "frame": "chest",
+        "offset_flz": [0.245, -0.185, -0.032],
+        "palm_facing": "camera",
+        "gesture": "open_splay",
+        "gesture_weight": 0.88,
+        "ik_weight": 0.96
+      },
+      "LH": {
+        "frame": "chest",
+        "offset_flz": [0.235, 0.155, -0.015],
+        "palm_facing": "camera",
+        "gesture": "open_splay",
+        "gesture_weight": 0.88,
+        "ik_weight": 0.94
+      },
+      "face": {"eye": 0, "mouth": 2}
+    },
+    {
+      "name": "signature_magnetic_fan",
+      "t0": 4.70,
+      "t1": 5.52,
+      "ramp_s": 0.14,
+      "head_coop": {"pitch_deg": 4.0, "yaw_deg": -10.0, "spine_lean_deg": 3.0},
+      "hip_pulse": {"freq_hz": 2.18, "amp_z": 0.018},
+      "LH": {
+        "frame": "chest",
+        "offset_flz": [0.228, 0.108, 0.032],
+        "pulse": {"freq_hz": 2.18, "phase_rad": 0.0, "amp_flz": [0.020, 0.036, 0.014]},
+        "palm_facing": "inward",
+        "gesture": "open_splay",
+        "gesture_weight": 0.96,
+        "ik_weight": 0.96
+      },
+      "RH": {
+        "frame": "chest",
+        "offset_flz": [0.220, -0.042, 0.012],
+        "pulse": {"freq_hz": 2.18, "phase_rad": 3.1416, "amp_flz": [0.020, 0.036, 0.014]},
+        "palm_facing": "inward",
+        "gesture": "open_splay",
+        "gesture_weight": 0.96,
+        "ik_weight": 0.96
+      },
+      "face": {"eye": 0, "mouth": 2}
+    },
+    {
+      "name": "signature_magnet_point_snap",
+      "t0": 5.62,
+      "t1": 6.02,
+      "ramp_s": 0.10,
+      "head_coop": {"pitch_deg": 2.0, "yaw_deg": -8.0},
+      "LH": {
+        "frame": "chest",
+        "offset_flz": [0.225, 0.108, 0.068],
+        "palm_facing": "diag_up_left",
+        "gesture": "index_point",
+        "gesture_weight": 0.99,
+        "ik_weight": 0.96
+      },
+      "RH": {
+        "frame": "chest",
+        "offset_flz": [0.225, -0.020, 0.022],
+        "palm_facing": "diag_up_left",
+        "gesture": "index_point",
+        "gesture_weight": 0.99,
+        "ik_weight": 0.96
+      },
+      "face": {"eye": 4, "mouth": 2}
+    },
+    {
+      "name": "cheek_L_frame_pose",
+      "t0": 6.20,
+      "t1": 6.72,
+      "ramp_s": 0.14,
+      "head_coop": {"pitch_deg": 0.0, "roll_deg": 2.0, "yaw_deg": 12.0},
+      "LH": {
+        "frame": "chest",
+        "offset_flz": [0.055, 0.305, 0.130],
+        "palm_facing": "camera",
+        "gesture": "cheek_L_frame",
+        "gesture_weight": 0.98,
+        "ik_weight": 0.97
+      },
+      "RH": {
+        "frame": "chest",
+        "offset_flz": [0.165, -0.220, 0.125],
+        "palm_facing": "camera",
+        "gesture": "cheek_L_frame",
+        "gesture_weight": 0.98,
+        "ik_weight": 0.97
+      },
+      "face": {"eye": 0, "mouth": 2}
+    },
+    {
+      "name": "finale_groove_bounce",
+      "t0": 6.86,
+      "t1": 7.42,
+      "ramp_s": 0.14,
+      "LH": {"gesture": "open_splay", "gesture_weight": 0.72},
+      "RH": {"gesture": "open_splay", "gesture_weight": 0.72},
+      "face": {"eye": 3, "mouth": 2}
+    },
+    {
+      "name": "finale_upward_push",
+      "t0": 7.52,
+      "t1": 8.00,
+      "ramp_s": 0.14,
+      "head_coop": {"pitch_deg": -5.0, "roll_deg": -6.0, "yaw_deg": -6.0},
+      "LH": {
+        "frame": "chest",
+        "offset_flz": [0.220, 0.230, 0.132],
+        "palm_facing": "camera",
+        "gesture": "open_splay",
+        "gesture_weight": 0.95,
+        "ik_weight": 0.96
+      },
+      "RH": {
+        "frame": "chest",
+        "offset_flz": [0.165, -0.220, 0.105],
+        "palm_facing": "camera",
+        "gesture": "open_splay",
+        "gesture_weight": 0.95,
+        "ik_weight": 0.96
+      },
+      "face": {"eye": 3, "mouth": 2}
+    }
+  ]
+}

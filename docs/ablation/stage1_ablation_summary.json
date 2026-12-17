@@ -1,0 +1,164 @@
+{
+  "fusion_report": {
+    "frames": 240,
+    "already_mirrored_left": true,
+    "has_camera_extrinsics": true,
+    "has_camera_intrinsics": true,
+    "image_size_hw": [
+      682,
+      720
+    ],
+    "reproj_median_px": 12.599,
+    "spatial_gate": {
+      "mode": "flowhmr_palm_reproj",
+      "reproj_median_px": 12.599,
+      "t0_cam_m": [
+        -0.1342,
+        1.3108,
+        2.91
+      ],
+      "img_diag_px": 991.73
+    },
+    "calibration": {
+      "used_samples": 316,
+      "raw_angle_deg": 13.7145,
+      "angle_deg": 13.7145,
+      "clamped": false,
+      "fallback_identity": false,
+      "median_residual_deg": 56.8075,
+      "R_cal": [
+        [
+          0.986593,
+          0.007325,
+          -0.163034
+        ],
+        [
+          0.02111,
+          0.984872,
+          0.171995
+        ],
+        [
+          0.161827,
+          -0.173131,
+          0.971513
+        ]
+      ]
+    },
+    "left": {
+      "detected_frames": 205,
+      "valid_frames": 124,
+      "wrist_valid_frames": 124,
+      "finger_valid_frames": 176,
+      "mean_conf_raw": 0.3425,
+      "mean_conf_smooth": 0.3301,
+      "mean_wrist_conf": 0.3301,
+      "mean_finger_conf": 0.4881,
+      "mean_finger_blend_weight": 0.9039,
+      "rejected_flip_frames": 64,
+      "rejected_spatial_frames": 5,
+      "rejected_swap_frames": 2,
+      "dorsal_clamped_joints": 4,
+      "bridged_wrist_gap_frames": 83,
+      "bridged_finger_gap_frames": 59,
+      "long_occlusion_frames": 5,
+      "mean_wrist_delta_deg": 48.116,
+      "max_fused_swing_deg": 72.199,
+      "max_forearm_twist_delta_deg": 13.486,
+      "max_wrist_pos_drift_m": 2.8785957662940594e-16,
+      "max_world_wrist_rot_err_rad": 6.885224453991863e-16
+    },
+    "right": {
+      "detected_frames": 215,
+      "valid_frames": 134,
+      "wrist_valid_frames": 134,
+      "finger_valid_frames": 195,
+      "mean_conf_raw": 0.3937,
+      "mean_conf_smooth": 0.3812,
+      "mean_wrist_conf": 0.3812,
+      "mean_finger_conf": 0.5537,
+      "mean_finger_blend_weight": 0.9381,
+      "rejected_flip_frames": 75,
+      "rejected_spatial_frames": 7,
+      "rejected_swap_frames": 1,
+      "dorsal_clamped_joints": 21,
+      "bridged_wrist_gap_frames": 102,
+      "bridged_finger_gap_frames": 44,
+      "long_occlusion_frames": 1,
+      "mean_wrist_delta_deg": 47.663,
+      "max_fused_swing_deg": 66.769,
+      "max_forearm_twist_delta_deg": 16.328,
+      "max_wrist_pos_drift_m": 2.7476618026966064e-16,
+      "max_world_wrist_rot_err_rad": 8.893335108129907e-16
+    }
+  },
+  "stage0_hand_metrics": {
+    "finger_max_deg": 27.91,
+    "finger_p95_deg": 24.74,
+    "finger_temporal_std_deg": 0.34,
+    "finger_max_frame_step_deg": 0.78,
+    "wrist_max_frame_step_deg": 36.07
+  },
+  "stage1_hand_metrics": {
+    "finger_max_deg": 93.6,
+    "finger_p95_deg": 67.38,
+    "finger_temporal_std_deg": 11.85,
+    "finger_max_frame_step_deg": 36.21,
+    "wrist_max_frame_step_deg": 44.99
+  },
+  "stage1_retarget_report": {
+    "frames_in": 240,
+    "frames_out": 192,
+    "src_fps": 30.0,
+    "out_fps": 24.0,
+    "target_bones": 88,
+    "mapped_body_joints": 22,
+    "mapped_finger_joints": 30,
+    "detected_rest_fwd": [
+      1.0,
+      0.0,
+      -0.0
+    ],
+    "detected_rest_left": [
+      -0.0,
+      1.0,
+      0.0
+    ],
+    "detected_rest_up": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "smpl_leg_len_m": 0.8208,
+    "target_leg_len_m": 0.3941,
+    "leg_scale_ratio": 0.4802,
+    "keep_global_xy": true,
+    "ground_mode": "flat",
+    "has_cropped_hands": false,
+    "smoothness": {
+      "unique_frame_ratio": 1.0,
+      "max_limb_jump_deg": 36.99,
+      "max_hips_step_m": 0.0177
+    }
+  },
+  "stage1_glb_verify": {
+    "all_passed": true,
+    "glbs": [
+      {
+        "glb": "animated.glb",
+        "size_mb": 3.62,
+        "bones": 88,
+        "rotation_channels": 88,
+        "morph_weight_channels": 0,
+        "finger_bones": 30,
+        "finger_bone_max_deg": 92.8,
+        "max_bone_rot_deg": 91.3,
+        "hips_travel_m": 0.27,
+        "passed": true
+      }
+    ]
+  },
+  "outputs": {
+    "compare_mp4": "runs\\ablation_v2\\stage1_wilor_hands\\stage0_vs_stage1.mp4",
+    "closeup_png": "runs\\ablation_v2\\stage1_wilor_hands\\stage0_vs_stage1_hands_closeup.png"
+  }
+}

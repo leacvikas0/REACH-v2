@@ -1,0 +1,496 @@
+{
+  "stage3_solver_report": {
+    "frames_in": 240,
+    "frames_out": 192,
+    "src_fps": 30.0,
+    "out_fps": 24.0,
+    "target_bones": 88,
+    "mapped_body_joints": 22,
+    "mapped_finger_joints": 30,
+    "detected_rest_fwd": [
+      1.0,
+      0.0,
+      -0.0
+    ],
+    "detected_rest_left": [
+      -0.0,
+      1.0,
+      0.0
+    ],
+    "detected_rest_up": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "smpl_leg_len_m": 0.8208,
+    "target_leg_len_m": 0.3941,
+    "leg_scale_ratio": 0.4802,
+    "keep_global_xy": true,
+    "ground_mode": "flat",
+    "has_cropped_hands": false,
+    "iterations": 13,
+    "outer_iterations": 4,
+    "initial_cost": 22779.5395,
+    "final_cost": 1632.6339,
+    "max_joint_limit_violation_deg": 0.0,
+    "max_floor_penetration_mm": 0.256,
+    "max_locked_foot_skate_mm": 0.839,
+    "clavicle_elevation_range_deg": [
+      -7.0,
+      16.4
+    ],
+    "clavicle_elevation_span_deg": 23.4,
+    "mean_head_orient_err_deg": 1.86,
+    "stance_segments": 22,
+    "nv": 57,
+    "solver": "wholebody_ik",
+    "windows_used": 1,
+    "wall_time_s": 6.9167,
+    "smoothness": {
+      "unique_frame_ratio": 1.0,
+      "max_limb_jump_deg": 45.83,
+      "max_hips_step_m": 0.0264
+    },
+    "fit_ms": 106.85,
+    "guidance_init_s": 1.043,
+    "solve_wall_s": 6.917,
+    "collision_model": {
+      "has_mesh": true,
+      "height_m": 0.9932,
+      "fit_time_ms": 105.73,
+      "num_primitives": 20,
+      "num_pairs": 138,
+      "by_kind": {
+        "round_cone": 3,
+        "ellipsoid": 9,
+        "capsule": 8
+      },
+      "skirt_detected": true,
+      "n_orphans_rejected": 0,
+      "head_lobes": 2,
+      "spine2_lobes": 3,
+      "primitives": [
+        {
+          "label": "Hips_skirt",
+          "role": "Hips",
+          "bone_idx": 0,
+          "kind": "round_cone",
+          "weight": 1.0,
+          "is_axial": true,
+          "length_m": 0.0675,
+          "r1_m": 0.1149,
+          "r2_m": 0.1583
+        },
+        {
+          "label": "Spine",
+          "role": "Spine",
+          "bone_idx": 11,
+          "kind": "ellipsoid",
+          "weight": 1.0,
+          "is_axial": true,
+          "radii_m": [
+            0.0847,
+            0.0668,
+            0.0201
+          ],
+          "center_local_m": [
+            0.004,
+            0.0284,
+            0.0024
+          ]
+        },
+        {
+          "label": "Spine1",
+          "role": "Spine1",
+          "bone_idx": 12,
+          "kind": "ellipsoid",
+          "weight": 1.0,
+          "is_axial": true,
+          "radii_m": [
+            0.0845,
+            0.0672,
+            0.0378
+          ],
+          "center_local_m": [
+            0.0032,
+            0.0181,
+            0.0027
+          ]
+        },
+        {
+          "label": "Spine2_core",
+          "role": "Spine2",
+          "bone_idx": 13,
+          "kind": "ellipsoid",
+          "weight": 1.0,
+          "is_axial": true,
+          "radii_m": [
+            0.0743,
+            0.0735,
+            0.0643
+          ],
+          "center_local_m": [
+            0.0095,
+            0.051,
+            0.0041
+          ]
+        },
+        {
+          "label": "Spine2_lobe_1",
+          "role": "Spine2",
+          "bone_idx": 13,
+          "kind": "ellipsoid",
+          "weight": 1.0,
+          "is_axial": true,
+          "radii_m": [
+            0.1113,
+            0.0802,
+            0.0383
+          ],
+          "center_local_m": [
+            0.0121,
+            0.0196,
+            -0.0765
+          ]
+        },
+        {
+          "label": "Spine2_lobe_2",
+          "role": "Spine2",
+          "bone_idx": 13,
+          "kind": "ellipsoid",
+          "weight": 1.0,
+          "is_axial": true,
+          "radii_m": [
+            0.1127,
+            0.0799,
+            0.0387
+          ],
+          "center_local_m": [
+            -0.0318,
+            0.0198,
+            0.0726
+          ]
+        },
+        {
+          "label": "Head_core",
+          "role": "Head",
+          "bone_idx": 39,
+          "kind": "ellipsoid",
+          "weight": 1.0,
+          "is_axial": true,
+          "radii_m": [
+            0.1901,
+            0.1656,
+            0.1509
+          ],
+          "center_local_m": [
+            -0.0385,
+            0.1397,
+            0.009
+          ]
+        },
+        {
+          "label": "Head_lobe_1",
+          "role": "Head",
+          "bone_idx": 39,
+          "kind": "ellipsoid",
+          "weight": 0.35,
+          "is_axial": true,
+          "radii_m": [
+            0.25,
+            0.1812,
+            0.1348
+          ],
+          "center_local_m": [
+            -0.0929,
+            -0.0547,
+            0.0188
+          ]
+        },
+        {
+          "label": "LeftArm",
+          "role": "LeftArm",
+          "bone_idx": 15,
+          "kind": "capsule",
+          "weight": 1.0,
+          "is_axial": false,
+          "length_m": 0.0695,
+          "radius_m": 0.0394
+        },
+        {
+          "label": "LeftForeArm",
+          "role": "LeftForeArm",
+          "bone_idx": 16,
+          "kind": "capsule",
+          "weight": 1.0,
+          "is_axial": false,
+          "length_m": 0.074,
+          "radius_m": 0.0557
+        },
+        {
+          "label": "LeftHand",
+          "role": "LeftHand",
+          "bone_idx": 17,
+          "kind": "ellipsoid",
+          "weight": 1.0,
+          "is_axial": false,
+          "radii_m": [
+            0.0525,
+            0.0411,
+            0.0169
+          ],
+          "center_local_m": [
+            0.0027,
+            0.0373,
+            -0.0018
+          ]
+        },
+        {
+          "label": "RightArm",
+          "role": "RightArm",
+          "bone_idx": 48,
+          "kind": "capsule",
+          "weight": 1.0,
+          "is_axial": false,
+          "length_m": 0.07,
+          "radius_m": 0.0391
+        },
+        {
+          "label": "RightForeArm",
+          "role": "RightForeArm",
+          "bone_idx": 49,
+          "kind": "capsule",
+          "weight": 1.0,
+          "is_axial": false,
+          "length_m": 0.0778,
+          "radius_m": 0.0559
+        },
+        {
+          "label": "RightHand",
+          "role": "RightHand",
+          "bone_idx": 50,
+          "kind": "ellipsoid",
+          "weight": 1.0,
+          "is_axial": false,
+          "radii_m": [
+            0.0528,
+            0.0409,
+            0.0169
+          ],
+          "center_local_m": [
+            0.0024,
+            0.0373,
+            0.0018
+          ]
+        },
+        {
+          "label": "LeftUpLeg",
+          "role": "LeftUpLeg",
+          "bone_idx": 1,
+          "kind": "capsule",
+          "weight": 1.0,
+          "is_axial": false,
+          "length_m": 0.1546,
+          "radius_m": 0.0418
+        },
+        {
+          "label": "LeftLeg",
+          "role": "LeftLeg",
+          "bone_idx": 2,
+          "kind": "round_cone",
+          "weight": 1.0,
+          "is_axial": false,
+          "length_m": 0.1346,
+          "r1_m": 0.0361,
+          "r2_m": 0.0467
+        },
+        {
+          "label": "LeftFoot",
+          "role": "LeftFoot",
+          "bone_idx": 3,
+          "kind": "capsule",
+          "weight": 1.0,
+          "is_axial": false,
+          "length_m": 0.0837,
+          "radius_m": 0.0553
+        },
+        {
+          "label": "RightUpLeg",
+          "role": "RightUpLeg",
+          "bone_idx": 6,
+          "kind": "capsule",
+          "weight": 1.0,
+          "is_axial": false,
+          "length_m": 0.1562,
+          "radius_m": 0.0416
+        },
+        {
+          "label": "RightLeg",
+          "role": "RightLeg",
+          "bone_idx": 7,
+          "kind": "round_cone",
+          "weight": 1.0,
+          "is_axial": false,
+          "length_m": 0.1356,
+          "r1_m": 0.0362,
+          "r2_m": 0.0465
+        },
+        {
+          "label": "RightFoot",
+          "role": "RightFoot",
+          "bone_idx": 8,
+          "kind": "capsule",
+          "weight": 1.0,
+          "is_axial": false,
+          "length_m": 0.0828,
+          "radius_m": 0.0551
+        }
+      ]
+    }
+  },
+  "penetration_audits": {
+    "stage0_baseline": {
+      "frames_audited": 192,
+      "height_m": 0.9932,
+      "prim_max_pen_mm": 128.662,
+      "prim_mean_pen_mm": 31.489,
+      "prim_pen_frame_pct": 100.0,
+      "prim_pen_pair_frames": 3202,
+      "worst_prim_pair": "LeftForeArm_vs_Hips_skirt",
+      "worst_prim_frame": 71,
+      "has_mesh_audit": true,
+      "mesh_sampled_verts": 1600,
+      "mesh_query_verts": 1020,
+      "mesh_pen_vert_pct": 9.749,
+      "mesh_pen_vert_pct_raw": 10.077,
+      "mesh_pen_frame_pct": 100.0,
+      "mesh_pen_depth_mean_mm": 12.267,
+      "mesh_pen_depth_max_mm": 39.533,
+      "mesh_pen_by_group_mean_verts": {
+        "larm_lhand": 51.77,
+        "rarm_rhand": 43.43,
+        "lleg": 2.16,
+        "rleg": 2.08
+      },
+      "mesh_pen_by_group_max_mm": {
+        "larm_lhand": 39.53,
+        "rarm_rhand": 39.29,
+        "lleg": 38.47,
+        "rleg": 36.53
+      }
+    },
+    "stage1_wilor": {
+      "frames_audited": 192,
+      "height_m": 0.9932,
+      "prim_max_pen_mm": 128.726,
+      "prim_mean_pen_mm": 31.434,
+      "prim_pen_frame_pct": 100.0,
+      "prim_pen_pair_frames": 3170,
+      "worst_prim_pair": "LeftForeArm_vs_Hips_skirt",
+      "worst_prim_frame": 71,
+      "has_mesh_audit": true,
+      "mesh_sampled_verts": 1600,
+      "mesh_query_verts": 1020,
+      "mesh_pen_vert_pct": 9.893,
+      "mesh_pen_vert_pct_raw": 10.223,
+      "mesh_pen_frame_pct": 100.0,
+      "mesh_pen_depth_mean_mm": 11.965,
+      "mesh_pen_depth_max_mm": 39.533,
+      "mesh_pen_by_group_mean_verts": {
+        "larm_lhand": 51.72,
+        "rarm_rhand": 44.95,
+        "lleg": 2.16,
+        "rleg": 2.08
+      },
+      "mesh_pen_by_group_max_mm": {
+        "larm_lhand": 39.53,
+        "rarm_rhand": 39.04,
+        "lleg": 38.47,
+        "rleg": 36.53
+      }
+    },
+    "stage2_wholebody_ik": {
+      "frames_audited": 192,
+      "height_m": 0.9932,
+      "prim_max_pen_mm": 112.539,
+      "prim_mean_pen_mm": 32.658,
+      "prim_pen_frame_pct": 100.0,
+      "prim_pen_pair_frames": 3608,
+      "worst_prim_pair": "LeftForeArm_vs_Hips_skirt",
+      "worst_prim_frame": 71,
+      "has_mesh_audit": true,
+      "mesh_sampled_verts": 1600,
+      "mesh_query_verts": 1020,
+      "mesh_pen_vert_pct": 9.513,
+      "mesh_pen_vert_pct_raw": 9.826,
+      "mesh_pen_frame_pct": 100.0,
+      "mesh_pen_depth_mean_mm": 11.825,
+      "mesh_pen_depth_max_mm": 39.394,
+      "mesh_pen_by_group_mean_verts": {
+        "larm_lhand": 50.95,
+        "rarm_rhand": 42.46,
+        "lleg": 1.81,
+        "rleg": 1.82
+      },
+      "mesh_pen_by_group_max_mm": {
+        "larm_lhand": 39.39,
+        "rarm_rhand": 39.33,
+        "lleg": 38.64,
+        "rleg": 35.19
+      }
+    },
+    "stage3_geometry": {
+      "frames_audited": 192,
+      "height_m": 0.9932,
+      "prim_max_pen_mm": 57.925,
+      "prim_mean_pen_mm": 17.293,
+      "prim_pen_frame_pct": 100.0,
+      "prim_pen_pair_frames": 863,
+      "worst_prim_pair": "LeftForeArm_vs_RightHand",
+      "worst_prim_frame": 117,
+      "has_mesh_audit": true,
+      "mesh_sampled_verts": 1600,
+      "mesh_query_verts": 1020,
+      "mesh_pen_vert_pct": 3.613,
+      "mesh_pen_vert_pct_raw": 3.938,
+      "mesh_pen_frame_pct": 100.0,
+      "mesh_pen_depth_mean_mm": 12.238,
+      "mesh_pen_depth_max_mm": 39.179,
+      "mesh_pen_by_group_mean_verts": {
+        "larm_lhand": 17.37,
+        "rarm_rhand": 15.88,
+        "lleg": 1.76,
+        "rleg": 1.84
+      },
+      "mesh_pen_by_group_max_mm": {
+        "larm_lhand": 39.18,
+        "rarm_rhand": 37.63,
+        "lleg": 38.41,
+        "rleg": 35.66
+      }
+    }
+  },
+  "stage3_glb_verify": {
+    "all_passed": true,
+    "glbs": [
+      {
+        "glb": "animated.glb",
+        "size_mb": 3.62,
+        "bones": 88,
+        "rotation_channels": 88,
+        "morph_weight_channels": 0,
+        "finger_bones": 30,
+        "finger_bone_max_deg": 92.8,
+        "max_bone_rot_deg": 104.1,
+        "hips_travel_m": 0.272,
+        "passed": true
+      }
+    ]
+  },
+  "outputs": {
+    "compare_front_mp4": "runs\\ablation_v2\\stage3_geometry_full\\stage2_vs_stage3.mp4",
+    "compare_34_mp4": "runs\\ablation_v2\\stage3_geometry_full\\stage2_vs_stage3_34.mp4",
+    "ablation_5col_mp4": "runs\\ablation_v2\\stage3_geometry_full\\ablation_5col_magnetic.mp4",
+    "clearance_closeup_png": "runs\\ablation_v2\\stage3_geometry_full\\stage2_vs_stage3_clearance_closeup.png"
+  }
+}

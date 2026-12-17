@@ -1,0 +1,17 @@
+{
+  "all_passed": true,
+  "glbs": [
+    {
+      "glb": "animated.glb",
+      "size_mb": 3.62,
+      "bones": 88,
+      "rotation_channels": 88,
+      "morph_weight_channels": 0,
+      "finger_bones": 30,
+      "finger_bone_max_deg": 27.9,
+      "max_bone_rot_deg": 89.5,
+      "hips_travel_m": 0.27,
+      "passed": true
+    }
+  ]
+}

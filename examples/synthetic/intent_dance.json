@@ -1,0 +1,24 @@
+{
+  "name": "synthetic_chibi_dance_demo",
+  "fps": 24,
+  "beats": [
+    {
+      "name": "peekaboo_face_cover",
+      "t0": 0.50,
+      "t1": 1.60,
+      "ramp_s": 0.20,
+      "head_coop": {"spine_lean_deg": 4.0, "pitch_deg": 5.0},
+      "LH": {"frame": "head", "offset_flz": [0.16, 0.11, 0.02], "gesture": "peekaboo_spread", "palm_facing": "camera"},
+      "RH": {"frame": "head", "offset_flz": [0.16, -0.11, 0.02], "gesture": "peekaboo_spread", "palm_facing": "camera"}
+    },
+    {
+      "name": "cheek_L_frame",
+      "t0": 2.10,
+      "t1": 3.40,
+      "ramp_s": 0.20,
+      "head_coop": {"roll_deg": 4.0},
+      "LH": {"frame": "head", "offset_flz": [0.18, 0.14, -0.02], "gesture": "cheek_L_frame", "palm_facing": "camera"},
+      "RH": {"frame": "head", "offset_flz": [0.18, -0.14, -0.02], "gesture": "cheek_L_frame", "palm_facing": "camera"}
+    }
+  ]
+}

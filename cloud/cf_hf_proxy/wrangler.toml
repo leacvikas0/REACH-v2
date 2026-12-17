@@ -1,0 +1,8 @@
+name = "reach-hf-proxy"
+main = "src/worker.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[vars]
+# Comma-separated owner/repo entries permitted through this read-only proxy.
+ALLOWED_REPOS = "facebook/sam-3d-body-dinov3,fafsaf1/flowhmr-0.46B,Ultralytics/YOLO26,yyfz233/Pi4,yilin-wu/FlowHMR"

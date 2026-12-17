@@ -1,0 +1,95 @@
+{
+  "stage1_kinematics": {
+    "max_floor_pen_mm": 0.29,
+    "max_locked_sole_drift_mm": 33.84,
+    "mean_locked_sole_drift_mm": 5.46,
+    "clavicle_max_rot_deg": 41.45,
+    "max_limb_jump_deg": 36.99,
+    "max_hips_step_m": 0.0177
+  },
+  "stage2_kinematics": {
+    "max_floor_pen_mm": 0.3,
+    "max_locked_sole_drift_mm": 23.4,
+    "mean_locked_sole_drift_mm": 0.75,
+    "clavicle_max_rot_deg": 21.16,
+    "max_limb_jump_deg": 44.33,
+    "max_hips_step_m": 0.0268
+  },
+  "stage2_solver_report": {
+    "frames_in": 240,
+    "frames_out": 192,
+    "src_fps": 30.0,
+    "out_fps": 24.0,
+    "target_bones": 88,
+    "mapped_body_joints": 22,
+    "mapped_finger_joints": 30,
+    "detected_rest_fwd": [
+      1.0,
+      0.0,
+      -0.0
+    ],
+    "detected_rest_left": [
+      -0.0,
+      1.0,
+      0.0
+    ],
+    "detected_rest_up": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "smpl_leg_len_m": 0.8208,
+    "target_leg_len_m": 0.3941,
+    "leg_scale_ratio": 0.4802,
+    "keep_global_xy": true,
+    "ground_mode": "flat",
+    "has_cropped_hands": false,
+    "iterations": 13,
+    "outer_iterations": 4,
+    "initial_cost": 14591.3938,
+    "final_cost": 379.1058,
+    "max_joint_limit_violation_deg": 0.0,
+    "max_floor_penetration_mm": 0.302,
+    "max_locked_foot_skate_mm": 0.826,
+    "clavicle_elevation_range_deg": [
+      -1.118,
+      18.854
+    ],
+    "clavicle_elevation_span_deg": 19.972,
+    "mean_head_orient_err_deg": 0.881,
+    "stance_segments": 22,
+    "nv": 57,
+    "solver": "wholebody_ik",
+    "windows_used": 1,
+    "wall_time_s": 4.3263,
+    "smoothness": {
+      "unique_frame_ratio": 1.0,
+      "max_limb_jump_deg": 44.33,
+      "max_hips_step_m": 0.0268
+    },
+    "total_call_wall_s": 4.327
+  },
+  "stage2_glb_verify": {
+    "all_passed": true,
+    "glbs": [
+      {
+        "glb": "animated.glb",
+        "size_mb": 3.62,
+        "bones": 88,
+        "rotation_channels": 88,
+        "morph_weight_channels": 0,
+        "finger_bones": 30,
+        "finger_bone_max_deg": 92.8,
+        "max_bone_rot_deg": 114.8,
+        "hips_travel_m": 0.27,
+        "passed": true
+      }
+    ]
+  },
+  "outputs": {
+    "compare_front_mp4": "runs\\ablation_v2\\stage2_wholebody_ik\\stage1_vs_stage2.mp4",
+    "compare_34_mp4": "runs\\ablation_v2\\stage2_wholebody_ik\\stage1_vs_stage2_34.mp4",
+    "stage2_front_mp4": "runs\\ablation_v2\\stage2_wholebody_ik\\stage2_front.mp4",
+    "stage2_34_mp4": "runs\\ablation_v2\\stage2_wholebody_ik\\stage2_34.mp4"
+  }
+}

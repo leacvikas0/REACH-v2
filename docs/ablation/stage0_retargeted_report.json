@@ -1,0 +1,35 @@
+{
+  "frames_in": 240,
+  "frames_out": 192,
+  "src_fps": 30.0,
+  "out_fps": 24.0,
+  "target_bones": 88,
+  "mapped_body_joints": 22,
+  "mapped_finger_joints": 30,
+  "detected_rest_fwd": [
+    1.0,
+    0.0,
+    -0.0
+  ],
+  "detected_rest_left": [
+    -0.0,
+    1.0,
+    0.0
+  ],
+  "detected_rest_up": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "smpl_leg_len_m": 0.8208,
+  "target_leg_len_m": 0.3941,
+  "leg_scale_ratio": 0.4802,
+  "keep_global_xy": true,
+  "ground_mode": "flat",
+  "has_cropped_hands": false,
+  "smoothness": {
+    "unique_frame_ratio": 1.0,
+    "max_limb_jump_deg": 37.04,
+    "max_hips_step_m": 0.0177
+  }
+}

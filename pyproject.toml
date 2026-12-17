@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reach-retarget"
+version = "0.2.0"
+description = "REACH: Retargeting, End-effectors, Articulation and Contacts for Humanoids"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "leacvikas0"}]
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2"]
+
+[project.optional-dependencies]
+preview = ["Pillow>=10"]
+hands = ["opencv-python>=4.8", "mediapipe>=0.10"]
+modal = ["modal>=0.64"]
+
+[project.urls]
+Repository = "https://github.com/leacvikas0/REACH"
+Issues = "https://github.com/leacvikas0/REACH/issues"
+
+[project.scripts]
+reach = "reachkit.cli:main"
+reachkit = "reachkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["reachkit*"]

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use REACH in your work, please cite this software alongside the upstream mocap and retargeting papers listed in docs/REFERENCES.md."
+type: software
+title: "REACH: Retargeting, End-effectors, Articulation and Contacts for Humanoids"
+version: "0.2.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/leacvikas0/REACH"
+authors:
+  - alias: "leacvikas0"
+abstract: "Work-in-progress mocap and universal humanoid retargeting toolkit (FlowHMR SMPL-H to any .glb/.fbx/.blend character rig, optional cropped-ROI 3D hand tracking, KinRef C_GEO bridge, ground/climb contact IK, and Blender 5.2 adapters)."

@@ -1,0 +1,20 @@
+{
+  "name": "synthetic_chibi_humanoid",
+  "fps": 24,
+  "world_up": "+Z",
+  "rest_facing": "+X",
+  "rest_left": "+Y",
+  "meters_per_unit": 1.0,
+  "arm_length_m": 0.288,
+  "ankle_sole_height_m": 0.072,
+  "skull_clearance_m": 0.162,
+  "outfit_clearance": false,
+  "hand_chirality": {
+    "curl_axis_rig": "+Z",
+    "curl_parity": "odd",
+    "splay_axis_rig": "+X",
+    "splay_parity": "odd",
+    "thumb_fold_axis_rig": "+Y",
+    "thumb_fold_parity": "even"
+  }
+}
